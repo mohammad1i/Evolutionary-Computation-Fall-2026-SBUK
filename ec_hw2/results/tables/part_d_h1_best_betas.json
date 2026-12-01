@@ -1,0 +1,23 @@
+{
+  "level": "S1",
+  "n_seeds": 30,
+  "nq_crossover": "uniform",
+  "beta_star_S1": {
+    "rastrigin": {
+      "RWS": 8.0,
+      "SUS": 4.0
+    },
+    "ackley": {
+      "RWS": 2.0,
+      "SUS": 2.0
+    },
+    "rosenbrock": {
+      "RWS": 8.0,
+      "SUS": 8.0
+    },
+    "nqueens_32": {
+      "RWS": 4.0,
+      "SUS": 1.0
+    }
+  }
+}

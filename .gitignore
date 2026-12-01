@@ -1,0 +1,17 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy raw logs & Part D checkpoints (reproducible via run_all.py)
+results/raw/
+**/checkpoints/
+*.tmp
+
+# Editor, OS & Word temp files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*.docx
