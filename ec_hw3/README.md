@@ -93,16 +93,14 @@ File names may differ slightly in the actual repository; adjust the paths above 
 ## Sources
 
 - Course lecture slides 84–162 (Evolutionary Computation, Persian).
-- A. E. Eiben and J. E. Smith, *Introduction to Evolutionary Computing*, 2nd ed., Springer, 2015 (Chapters 2–5).
-- *Genetic Algorithm* (Persian textbook), Shahid Bahonar University of Kerman Press.
+- A. E. Eiben and J. E. Smith, *Introduction to Evolutionary Computing*, 2nd ed., Springer, 2015.
+- *Genetic Algorithm* (Dr. Hossein Nezamabadi Pour), Shahid Bahonar University of Kerman.
 
 ---
 
 ## Limitations
 
 - The analytical problems (P1–P18) were solved by hand and submitted as a handwritten document. They were intentionally **not uploaded** to GitHub, so they are not part of this repository.
-- The typed answers are written in Persian, so formulas and terminology follow the lecture slides.
-- Answers follow the course slides, supplemented by the Eiben & Smith textbook where the slides are brief. Some points are the author's own reasoning rather than a direct statement from the slides.
 
 ---
 
